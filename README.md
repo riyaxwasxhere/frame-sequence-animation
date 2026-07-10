@@ -1,16 +1,53 @@
-# React + Vite
+# 🎞️ Frame Sequence Animation
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based project demonstrating scroll-driven frame-by-frame animation using the HTML5 Canvas API. This project was built to learn how image sequences, canvas rendering, and smooth scroll interactions work together to create immersive web experiences.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- 🎨 HTML5 Canvas rendering
+- 📜 Scroll-driven frame animation
+- 🖼️ Image sequence loading
+- ⚡ Smooth animation playback
+- 📱 Responsive layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- HTML5 Canvas 
+- JavaScript
+- CSS
+
+---
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/riyaxwasxhere/frame-sequence-animation.git
+
+cd frame-sequence-animation
+npm install
+npm run dev
+```
+
+---
+
+## 🎯 What I Learned
+
+- Working with the HTML5 Canvas
+- Rendering image sequences efficiently
+- Creating scroll-based animations
+- Managing animation performance in React
+- Building interactive web experiences
+
+---
+
+## 👩‍💻 Author
+
+**Riya Dutta**
+
+GitHub: https://github.com/riyaxwasxhere
